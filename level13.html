@@ -1,39 +1,459 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Level 2</title>
+    <title>Level 14</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+    <h1>test</h1>
 
-        <header class="navbar">
-            <a href="index.html" class="logo" aria-label="Zoo Coding home">
-                🦁
-            </a>
+    <header class="navbar">
+        <a href="index.html" class="logo" aria-label="Zoo Coding home">
+            🦁
+        </a>
 
-            <div class="site-title">Zoo Coding</div>
+        <div class="site-title">Zoo Coding</div>
 
-            <div class="menu-container">
-                <button
-                    class="menu-button"
-                    id="menuButton"
-                    aria-label="Open navigation menu"
-                    aria-expanded="false">
-                    <span>▦</span>
+        <div class="menu-container">
+            <button class="menu-button" id="menuButton" aria-label="Open navigation menu" aria-expanded="false">
+                <span>▦</span>
+            </button>
+
+            <nav class="dropdown-menu" id="dropdownMenu" hidden>
+                <a href="index.html">Levels</a>
+                <a href="FAQ.html">FAQ</a>
+                <a href="index.html">Home</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+
+        <h1>Level 14: Solving Problems with Algorithms</h1>
+        <button><a href="index.html">Back to the home page</a></button>
+
+
+
+
+        <section id="lesson-intro">
+
+            <h2>🤖 Let's Learn About Algorithms!</h2>
+
+            <p id="lesson-progress">Lesson 1 of 4</p>
+
+            <div class="lesson-step">
+                <h3>What is an algorithm?</h3>
+
+                <p>
+                    An <strong>algorithm</strong> is a step-by-step set of instructions
+                    used to solve a problem or complete a task.
+                </p>
+
+                <p>
+                    Computers take every instruction literally. If you put steps in the
+                    wrong order or skip a detail, your algorithm will have a bug!
+                </p>
+
+                <button class="next-lesson-button">Next</button>
+            </div>
+
+            <div class="lesson-step" hidden>
+                <h3>Step 1: Order Matters (Sequencing)</h3>
+
+                <p>
+                    When guiding our <strong>Zoo Feeder Bot</strong> across the zoo map,
+                    the exact order of turns and moves matters.
+                </p>
+
+                <div class="code-example">repeat(3) {
+                    move()
+                    }
+                    turnRight()
+                    feed()</div>
+
+                <p>
+                    Here, the bot moves forward 3 spaces <strong>before</strong> turning
+                    right and feeding the animal!
+                </p>
+
+                <button class="next-lesson-button">Next</button>
+            </div>
+
+            <div class="lesson-step" hidden>
+                <h3>Step 2: Making Decisions (If / Else)</h3>
+
+                <p>
+                    Smart algorithms don't just follow one path—they check conditions
+                    and make choices using <strong>if</strong> and <strong>else</strong>.
+                </p>
+
+                <div class="code-example">if (animal == "sleeping") {
+                    skip()
+                    } else {
+                    feed()
+                    }</div>
+
+                <p>
+                    This keeps our Feeder Bot from accidentally waking up sleeping peacocks!
+                </p>
+
+                <button class="next-lesson-button">Next</button>
+            </div>
+
+            <div class="lesson-step" hidden>
+                <h3>Step 3: Problem Solving Like a Programmer</h3>
+
+                <p>To solve tough zoo puzzles, break big problems into smaller steps:</p>
+
+                <ul>
+                    <li><strong>Plan the route:</strong> Count spaces and plan turns first.</li>
+                    <li><strong>Spot patterns:</strong> Use <code>repeat()</code> instead of writing <code>move()</code>
+                        over and
+                        over.</li>
+                    <li><strong>Check safety rules:</strong> Never walk into sleeping peacocks (🦚)!</li>
+                </ul>
+
+                <strong>Ready to program the Midnight Zoo Feeder Bot?</strong>
+
+                <button id="start-challenges-button">Start Challenges!</button>
+            </div>
+
+        </section>
+
+        <!-- CHALLENGES -->
+        <section id="challenge-box" hidden>
+
+            <p id="progress">Challenge 1 of 3</p>
+
+            <h2 id="challenge-title">Challenge 1: Feed the Monkeys!</h2>
+
+            <p id="challenge-prompt">
+                The Feeder Bot (🤖) starts at the top-left facing right (➡️). Move 3 spaces forward to reach the Monkeys
+                (🐒)
+                and feed them!
+            </p>
+
+            <div class="code-example" id="hint">repeat(3) {
+                move()
+                }
+                feed()</div>
+
+            <textarea id="commandInput" placeholder="Enter your algorithm here" rows="6"></textarea>
+
+            <button id="submitButton">Run Code!</button>
+
+            <p id="feedback" aria-live="polite"></p>
+
+        </section>
+
+        <!-- GAME BOARD AND REWARD AREA -->
+        <section id="game-area" hidden>
+
+            <h3 id="game-instructions">Guide the Feeder Bot (🤖) without waking the Sleeping Peacocks (🦚)!</h3>
+
+            <div id="gamescreen">
+                <div id="zoo-grid"></div>
+            </div>
+
+            <!-- APPEARS AFTER THE THIRD CHALLENGE -->
+            <button id="reward-button" hidden>I did it!</button>
+
+            <!-- REWARD REPLACES THE GAME BOARD -->
+            <section id="reward-container" hidden>
+
+                <h2>You unlocked a new character!</h2>
+
+                <div id="character">
+                    <img src="rewards/level4-lion.png" alt="New zoo animal">
+                </div>
+
+                <p>Congratulations! You completed Level 14: Algorithms!</p>
+
+                <button id="next-level-button" onclick="window.location.href='level14.html'">
+                    Next Level
                 </button>
 
-                <nav class="dropdown-menu" id="dropdownMenu" hidden>
-                    <a href="index.html">Levels</a>
-                    <a href="FAQ.html">FAQ</a>
-                    <a href="index.html">Home</a>
-                </nav>
-            </div>
-        </header>
-    <h1>Level 13: Problem Solving with Algorithms!</h1>
-    <button><a href="index.html">Back to the home page</a></button>
-    
-<script type="module" src="js/auth-guard.js"></script>
+            </section>
+
+        </section>
+
+    </main>
+
+    <script>
+
+        const menuButton = document.getElementById("menuButton");
+        const dropdownMenu = document.getElementById("dropdownMenu");
+
+        menuButton.addEventListener("click", () => {
+            dropdownMenu.hidden = !dropdownMenu.hidden;
+        });
+
+        // LESSON STEPS
+        const lessonSteps = document.querySelectorAll(".lesson-step");
+        const lessonProgress = document.getElementById("lesson-progress");
+        let currentLesson = 0;
+
+        document.querySelectorAll(".next-lesson-button").forEach(button => {
+            button.addEventListener("click", () => {
+                lessonSteps[currentLesson].hidden = true;
+                currentLesson++;
+                lessonSteps[currentLesson].hidden = false;
+                lessonProgress.innerText = `Lesson ${currentLesson + 1} of 4`;
+            });
+        });
+
+        // START CHALLENGES
+        const lessonIntro = document.getElementById("lesson-intro");
+        const challengeBox = document.getElementById("challenge-box");
+        const gameArea = document.getElementById("game-area");
+
+        document.getElementById("start-challenges-button").addEventListener("click", () => {
+            lessonIntro.hidden = true;
+            challengeBox.hidden = false;
+            gameArea.hidden = false;
+            loadChallenge(0);
+        });
+
+        const zooMap = [
+            ['K', '.', '.', 'M', '.'],
+            ['.', 'X', 'X', '.', '.'],
+            ['.', '.', '.', 'P', '.'],
+            ['.', 'X', '.', '.', '.'],
+            ['.', '.', '.', 'L', '.']
+        ];
+
+        const dirArrows = ['➡️', '⬇️', '⬅️', '⬆️'];
+        let bot = { r: 0, c: 0, dir: 0 };
+        let fedSet = new Set();
+        let currentChallenge = 0;
+        let isRunning = false;
+
+        const challenges = [
+            {
+                title: "Challenge 1: Feed the Monkeys!",
+                prompt: "Move the Feeder Bot 3 spaces right to reach the Monkeys (🐒) and call feed()!",
+                hint: "repeat(3) {\n    move()\n}\nfeed()",
+                targetAnimals: ['M']
+            },
+            {
+                title: "Challenge 2: Route to the Penguins!",
+                prompt: "Reach the Monkeys (🐒), feed them, then turnRight() and move 2 spaces down to feed the Penguins (🐧)!",
+                hint: "repeat(3) {\n    move()\n}\nfeed()\nturnRight()\nrepeat(2) {\n    move()\n}\nfeed()",
+                targetAnimals: ['M', 'P']
+            },
+            {
+                title: "Challenge 3: Full Midnight Feeding Route!",
+                prompt: "Feed ALL THREE enclosures: Monkeys (🐒), Penguins (🐧), and Lions (🦁) in one algorithm without hitting a peacock!",
+                hint: "// Chain your loops together!\n// Move 3 -> feed -> turnRight -> move 2 -> feed -> move 2 -> feed",
+                targetAnimals: ['M', 'P', 'L']
+            }
+        ];
+
+        function renderGrid() {
+            const grid = document.getElementById("zoo-grid");
+            grid.innerHTML = "";
+            for (let r = 0; r < 5; r++) {
+                for (let c = 0; c < 5; c++) {
+                    const cell = document.createElement("div");
+                    cell.className = "grid-cell";
+                    const tile = zooMap[r][c];
+
+                    if (tile === 'X') {
+                        cell.classList.add("hazard");
+                        cell.textContent = "🦚";
+                    } else if (tile === 'M') {
+                        cell.textContent = "🐒";
+                        if (fedSet.has('M')) cell.classList.add("fed");
+                    } else if (tile === 'P') {
+                        cell.textContent = "🐧";
+                        if (fedSet.has('P')) cell.classList.add("fed");
+                    } else if (tile === 'L') {
+                        cell.textContent = "🦁";
+                        if (fedSet.has('L')) cell.classList.add("fed");
+                    } else if (tile === 'K') {
+                        cell.textContent = "🏠";
+                    }
+
+                    if (bot.r === r && bot.c === c) {
+                        cell.textContent = "🤖" + dirArrows[bot.dir];
+                        cell.style.fontSize = "18px";
+                    }
+                    grid.appendChild(cell);
+                }
+            }
+        }
+
+        function resetBot() {
+            bot = { r: 0, c: 0, dir: 0 };
+            fedSet = new Set();
+            renderGrid();
+        }
+
+        function loadChallenge(i) {
+            currentChallenge = i;
+            const ch = challenges[i];
+            document.getElementById("progress").innerText = `Challenge ${i + 1} of ${challenges.length}`;
+            document.getElementById("challenge-title").innerText = ch.title;
+            document.getElementById("challenge-prompt").innerText = ch.prompt;
+            document.getElementById("hint").innerText = ch.hint;
+            document.getElementById("commandInput").value = "";
+            document.getElementById("feedback").innerText = "";
+            resetBot();
+        }
+
+        // Turn the typed code into a flat list of actions
+        function parse(code) {
+            code = code.replace(/\/\/.*$/gm, "");
+            const re = /repeat\s*\(\s*(\d+)\s*\)\s*\{|\}|(move|turnRight|turnLeft|feed)\s*\(\s*\)\s*;?|\s+/y;
+            const stack = [[]];
+            const counts = [];
+            let pos = 0;
+            while (pos < code.length) {
+                re.lastIndex = pos;
+                const m = re.exec(code);
+                if (!m) throw new Error(`I don't understand: "${code.slice(pos, pos + 12).trim()}"`);
+                pos = re.lastIndex;
+                if (m[1] !== undefined) {
+                    counts.push(parseInt(m[1], 10));
+                    stack.push([]);
+                } else if (m[0] === "}") {
+                    if (stack.length === 1) throw new Error("Extra } found!");
+                    const body = stack.pop();
+                    const n = counts.pop();
+                    for (let i = 0; i < n; i++) stack[stack.length - 1].push(...body);
+                } else if (m[2]) {
+                    stack[stack.length - 1].push(m[2]);
+                }
+            }
+            if (stack.length > 1) throw new Error("Missing a } somewhere!");
+            if (stack[0].length > 200) throw new Error("That's too many steps!");
+            return stack[0];
+        }
+
+        const sleep = ms => new Promise(res => setTimeout(res, ms));
+
+        document.getElementById("submitButton").addEventListener("click", async () => {
+            if (isRunning) return;
+            const feedback = document.getElementById("feedback");
+            const ch = challenges[currentChallenge];
+            let actions;
+            try {
+                actions = parse(document.getElementById("commandInput").value);
+            } catch (e) {
+                feedback.innerText = "🐛 " + e.message;
+                return;
+            }
+            if (actions.length === 0) { feedback.innerText = "Type some commands first!"; return; }
+
+            isRunning = true;
+            resetBot();
+            const dr = [0, 1, 0, -1], dc = [1, 0, -1, 0];
+
+            for (const a of actions) {
+                await sleep(350);
+                if (a === "turnRight") bot.dir = (bot.dir + 1) % 4;
+                else if (a === "turnLeft") bot.dir = (bot.dir + 3) % 4;
+                else if (a === "move") {
+                    const nr = bot.r + dr[bot.dir], nc = bot.c + dc[bot.dir];
+                    if (nr < 0 || nr > 4 || nc < 0 || nc > 4) {
+                        feedback.innerText = "💥 The bot walked off the map! Try again.";
+                        renderGrid(); isRunning = false; return;
+                    }
+                    bot.r = nr; bot.c = nc;
+                    if (zooMap[nr][nc] === 'X') {
+                        renderGrid();
+                        feedback.innerText = "🦚 Oh no, you woke a sleeping peacock! Try again.";
+                        isRunning = false; return;
+                    }
+                } else if (a === "feed") {
+                    const tile = zooMap[bot.r][bot.c];
+                    if (['M', 'P', 'L'].includes(tile)) fedSet.add(tile);
+                    else {
+                        renderGrid();
+                        feedback.innerText = "There's no animal here to feed!";
+                        isRunning = false; return;
+                    }
+                }
+                renderGrid();
+            }
+
+            const done = ch.targetAnimals.every(t => fedSet.has(t));
+            isRunning = false;
+            if (!done) {
+                feedback.innerText = "Almost! Some animals are still hungry. Try again.";
+                return;
+            }
+            feedback.innerText = "✅ Great job!";
+            await sleep(900);
+            if (currentChallenge < challenges.length - 1) loadChallenge(currentChallenge + 1);
+            else document.getElementById("reward-button").hidden = false;
+        });
+
+        document.getElementById("reward-button").addEventListener("click", () => {
+            challengeBox.hidden = true;
+            document.getElementById("game-instructions").hidden = true;
+            document.getElementById("gamescreen").hidden = true;
+            document.getElementById("reward-button").hidden = true;
+            document.getElementById("reward-container").hidden = false;
+        });
+    </script>
+
+    <style>
+        #challenge-box,
+        #lesson-intro,
+        #lesson-step,
+        #game-instructions{
+            width: 750px;
+            margin: 30px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 14px;
+            box-sizing: border-box;
+        }
+
+
+        #zoo-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 55px);
+            grid-template-rows: repeat(5, 55px);
+            gap: 4px;
+            justify-content: center;
+            margin: 15px auto;
+        }
+
+        .grid-cell {
+            width: 55px;
+            height: 55px;
+            border: 2px solid #ccc;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            background-color: #f9f9f9;
+        }
+
+        .grid-cell.hazard {
+            background-color: #ffe3e3;
+            border-color: #ffa8a8;
+        }
+
+        .grid-cell.fed {
+            background-color: #d3f9d8;
+            border-color: #69db7c;
+        }
+
+        .code-example {
+            white-space: pre-wrap;
+            text-align: left;
+        }
+    </style>
+
+
+    <script type="module" src="js/auth-guard.js"> </script>
 </body>
+
 </html>
