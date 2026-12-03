@@ -1,39 +1,330 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Level 2</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-        <header class="navbar">
-            <a href="index.html" class="logo" aria-label="Zoo Coding home">
-                🦁
-            </a>
+    <header class="navbar">
+        <a href="index.html" class="logo" aria-label="Zoo Coding home">
+            🦁
+        </a>
 
-            <div class="site-title">Zoo Coding</div>
+        <div class="site-title">Zoo Coding</div>
 
-            <div class="menu-container">
-                <button
-                    class="menu-button"
-                    id="menuButton"
-                    aria-label="Open navigation menu"
-                    aria-expanded="false">
-                    <span>▦</span>
-                </button>
+        <div class="menu-container">
+            <button class="menu-button" id="menuButton" aria-label="Open navigation menu" aria-expanded="false">
+                <span>▦</span>
+            </button>
 
-                <nav class="dropdown-menu" id="dropdownMenu" hidden>
-                    <a href="index.html">Levels</a>
-                    <a href="FAQ.html">FAQ</a>
-                    <a href="index.html">Home</a>
-                </nav>
-            </div>
-        </header>
+            <nav class="dropdown-menu" id="dropdownMenu" hidden>
+                <a href="index.html">Levels</a>
+                <a href="FAQ.html">FAQ</a>
+                <a href="index.html">Home</a>
+            </nav>
+        </div>
+    </header>
     <h1>Level 12: Cybersecurity!</h1>
     <button><a href="index.html">Back to the home page</a></button>
-    
-<script type="module" src="js/auth-guard.js"></script>
+
+    <main>
+
+        <h1>Level 5: Zoo Cyber Security (CTF)!</h1>
+
+        <button class="back-home-button" onclick="window.location.href='index.html'">
+            Back to the home page
+        </button>
+
+        <!-- LESSON CARDS -->
+        <section id="lesson-intro">
+
+            <h2>🛡️ Welcome to the Zoo Cyber Defense Team!</h2>
+
+            <p id="lesson-progress">Lesson 1 of 4</p>
+
+            <div class="lesson-step">
+                <h3>What is a CTF (Capture the Flag)?</h3>
+
+                <p>
+                    In cybersecurity, a <strong>Capture the Flag (CTF)</strong> is a puzzle game
+                    where you act as a digital detective. Your mission is to find hidden clues,
+                    decode secret messages, and uncover secret passcodes (called <strong>flags</strong>)
+                    to protect a system!
+                </p>
+
+                <p>
+                    Today, a sneaky raccoon hacker scrambled the City Zoo's security codes.
+                    You'll need to recover 3 secret codes to lock down the enclosures!
+                </p>
+
+                <button class="next-lesson-button">Next</button>
+            </div>
+
+            <div class="lesson-step" hidden>
+                <h3>Tool #1: Base64 Encoding</h3>
+
+                <p>
+                    Computers often turn text into a special alphabet of letters, numbers,
+                    and <code>=</code> signs called <strong>Base64</strong> so data can travel
+                    safely across networks.
+                </p>
+
+                <div class="code-example">Normal Text: HELLO_ZOO
+                    Base64 Text: SEVMTE9fWk9P</div>
+
+                <p>
+                    Notice the <code>==</code> or <code>=</code> at the end? That's a classic
+                    clue that a message is written in <strong>Base64</strong>!
+                </p>
+
+                <button class="next-lesson-button">Next</button>
+            </div>
+
+            <div class="lesson-step" hidden>
+                <h3>Tool #2: CyberChef (The Cyber Swiss Army Knife)</h3>
+
+                <p>
+                    Security analysts use a free web tool called <strong>CyberChef</strong>
+                    to decode messages in seconds.
+                </p>
+
+                <ul>
+                    <li><strong>Step 1:</strong> Open CyberChef in a new browser tab.</li>
+                    <li><strong>Step 2:</strong> Drag <strong>"From Base64"</strong> from the Operations list into the
+                        <strong>Recipe</strong> box.
+                    </li>
+                    <li><strong>Step 3:</strong> Paste the scrambled text into the <strong>Input</strong> box to see the
+                        secret message in the <strong>Output</strong>!</li>
+                </ul>
+
+                <button class="next-lesson-button">Next</button>
+            </div>
+
+            <div class="lesson-step" hidden>
+                <h3>Tool #3: Inspecting Web Pages</h3>
+
+                <p>
+                    Sometimes programmers accidentally leave secret notes inside a website's
+                    HTML code using comment tags:
+                </p>
+
+                <div class="code-example">&lt;!-- Secret notes look like this! --&gt;</div>
+
+                <p>
+                    You can view any webpage's hidden code by <strong>Right-Clicking</strong>
+                    on the page and choosing <strong>"Inspect"</strong> or <strong>"View Page Source"</strong>!
+                </p>
+
+                <strong>Ready to catch the raccoon hacker? Let's begin!</strong>
+
+                <button id="start-challenges-button">Start Challenges!</button>
+            </div>
+
+        </section>
+
+        <!-- CHALLENGES -->
+        <section id="challenge-box" hidden>
+
+            <p id="progress">Challenge 1 of 3</p>
+
+            <h2 id="challenge-title">Challenge 1: Intercepted Radio Signal!</h2>
+
+            <p id="challenge-prompt">
+                We intercepted a Base64 message from the zoo's front gate. Use CyberChef ("From Base64") to decode it
+                and enter the secret passphrase below!
+            </p>
+
+            <p>
+                <a class="tool-link" href="https://gchq.github.io/CyberChef/" target="_blank" rel="noopener noreferrer">
+                    🧰 Open CyberChef in New Tab
+                </a>
+            </p>
+
+            <div class="code-example" id="hint">Wk9PX0dBVEVfT1BFTg==</div>
+
+            <input type="text" id="commandInput" placeholder="Enter decoded secret code here"
+                style="padding: 10px; width: 80%; max-width: 350px; font-family: monospace; font-size: 16px;" />
+
+            <br><br>
+            <button id="submitButton">Submit Code!</button>
+
+            <p id="feedback" aria-live="polite"></p>
+
+        </section>
+
+        <!-- GAME BOARD AND REWARD AREA -->
+        <section id="game-area" hidden>
+
+            <h3 id="game-instructions">Zoo Security Terminal Status:</h3>
+
+            <div id="gamescreen">
+                <div class="cyber-card" id="terminal-status">
+                    <p id="lock-1">🔒 Gate 1 (Front Entrance): <strong>LOCKED</strong></p>
+                    <p id="lock-2">🔒 Gate 2 (Panda Vault): <strong>LOCKED</strong></p>
+                    <p id="lock-3">🔒 Gate 3 (Tiger Enclosure): <strong>LOCKED</strong></p>
+                </div>
+            </div>
+
+            <!-- APPEARS AFTER THE THIRD CHALLENGE 
+            <button id="reward-button" hidden>I did it!</button>-->
+
+            <!-- REWARD REPLACES THE GAME BOARD -->
+            <section id="reward-container" hidden>
+
+                <h2>You unlocked a new character!</h2>
+
+                <div id="character">
+                    <img src="rewards/level5-raccoon.png" alt="Cyber Detective Raccoon">
+                </div>
+
+                <p>Congratulations! You solved all 3 Zoo Cybersecurity challenges!</p>
+
+                <button id="next-level-button" onclick="window.location.href='index.html'">
+                    Back to Levels
+                </button>
+
+            </section>
+
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- DEVELOPER NOTE FOR CHALLENGE 2:                                       -->
+        <!-- Panda Vault Backup Code (Base64): UEFOREFfVkFVTFRfODg=                -->
+        <!-- Decode this in CyberChef to unlock Gate 2!                            -->
+        <!-- ===================================================================== -->
+
+    </main>
+
+    <script>
+        // NAVIGATION MENU
+        const menuButton = document.getElementById("menuButton");
+        const dropdownMenu = document.getElementById("dropdownMenu");
+
+        menuButton.addEventListener("click", () => {
+            dropdownMenu.hidden = !dropdownMenu.hidden;
+        });
+
+        // LESSON STEPS
+        const lessonSteps = document.querySelectorAll(".lesson-step");
+        const lessonProgress = document.getElementById("lesson-progress");
+        let currentLesson = 0;
+
+        document.querySelectorAll(".next-lesson-button").forEach(button => {
+            button.addEventListener("click", () => {
+                lessonSteps[currentLesson].hidden = true;
+                currentLesson++;
+                lessonSteps[currentLesson].hidden = false;
+                lessonProgress.innerText = `Lesson ${currentLesson + 1} of 4`;
+            });
+        });
+
+        // START CHALLENGES
+        const lessonIntro = document.getElementById("lesson-intro");
+        const challengeBox = document.getElementById("challenge-box");
+        const gameArea = document.getElementById("game-area");
+
+        document.getElementById("start-challenges-button").addEventListener("click", () => {
+            lessonIntro.hidden = true;
+            challengeBox.hidden = false;
+            gameArea.hidden = false;
+            loadChallenge(0);
+        });
+
+        // CTF CHALLENGES DATA
+        let currentChallenge = 0;
+
+        const challenges = [
+            {
+                title: "Challenge 1: Intercepted Radio Signal!",
+                prompt: "We intercepted a Base64 message from the zoo's front gate. Use CyberChef ('From Base64') to decode it and enter the secret passphrase below!",
+                hint: "Wk9PX0dBVEVfT1BFTg==",
+                answer: "ZOO_GATE_OPEN",
+                lockId: "lock-1",
+                lockText: "✅ Gate 1 (Front Entrance): SECURED"
+            },
+            {
+                title: "Challenge 2: Hidden Developer Comment!",
+                prompt: "A zookeeper accidentally hid the Panda Vault's Base64 code inside this webpage's HTML code! Right-click anywhere on this page, click 'View Page Source' (or 'Inspect'), find the Base64 code in the comments, and decode it in CyberChef!",
+                hint: "Hint: Look near the bottom of the HTML source code for <!-- DEVELOPER NOTE -->",
+                answer: "PANDA_VAULT_88",
+                lockId: "lock-2",
+                lockText: "✅ Gate 2 (Panda Vault): SECURED"
+            },
+            {
+                title: "Challenge 3: Backwards Security Log!",
+                prompt: "The raccoon wrote the Tiger Enclosure code backwards! Read the log below from right to left to find the real code.",
+                hint: "DEKCOL_REGIT",
+                answer: "TIGER_LOCKED",
+                lockId: "lock-3",
+                lockText: "✅ Gate 3 (Tiger Enclosure): SECURED"
+            }
+        ];
+
+        function loadChallenge(i) {
+            currentChallenge = i;
+            const ch = challenges[i];
+            document.getElementById("progress").innerText = `Challenge ${i + 1} of ${challenges.length}`;
+            document.getElementById("challenge-title").innerText = ch.title;
+            document.getElementById("challenge-prompt").innerText = ch.prompt;
+            document.getElementById("hint").innerText = ch.hint;
+            document.getElementById("commandInput").value = "";
+            document.getElementById("feedback").innerText = "";
+        }
+
+        document.getElementById("submitButton").addEventListener("click", () => {
+            const feedback = document.getElementById("feedback");
+            const input = document.getElementById("commandInput");
+            const ch = challenges[currentChallenge];
+
+            if (input.value.trim().toUpperCase() !== ch.answer) {
+                feedback.innerText = "❌ Access denied. Check your decoding and try again.";
+                return;
+            }
+
+            const lock = document.getElementById(ch.lockId);
+            lock.innerText = ch.lockText;
+            lock.style.color = "green";
+            feedback.innerText = "✅ Correct!";
+
+            if (currentChallenge < challenges.length - 1) {
+                setTimeout(() => loadChallenge(currentChallenge + 1), 900);
+            } else {
+                document.getElementById("submitButton").hidden = true;
+                document.getElementById("reward-button").hidden = false;
+            }
+        });
+
+        document.getElementById("reward-button").addEventListener("click", () => {
+            challengeBox.hidden = true;
+            document.getElementById("game-instructions").hidden = true;
+            document.getElementById("gamescreen").hidden = true;
+            document.getElementById("reward-button").hidden = true;
+            document.getElementById("reward-container").hidden = false;
+        });
+    </script>
+
+
+    <style>
+        #challenge-box,
+        #lesson-intro,
+        #lesson-step,
+        #game-instructions {
+            width: 750px;
+            margin: 30px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 14px;
+            box-sizing: border-box;
+        }
+    </style>
+
+
+    <script type="module" src="js/auth-guard.js"></script>
 </body>
+
 </html>
