@@ -1121,3 +1121,217 @@ button {
 .lesson-page .secondary-button:hover {
     background: #e7f0df;
 }
+
+
+/* ========================================
+   LEVEL 14 - ARTIFICIAL INTELLIGENCE
+======================================== */
+
+.level14-page [hidden] {
+    display: none !important;
+}
+
+.level14-page .level14-main {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.level14-page .level14-main h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* LESSON CARDS */
+
+.level14-page .lesson-card,
+.level14-page .activity-card,
+.level14-page .activity-intro,
+.level14-page .ai-finish-section,
+.level14-page .ai-reward-section {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    margin: 25px auto;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.level14-page .lesson-card h2,
+.level14-page .ai-activity-section h2,
+.level14-page .ai-finish-section h2,
+.level14-page .ai-reward-section h2 {
+    text-align: center;
+}
+
+.level14-page .lesson-card p,
+.level14-page .activity-card p,
+.level14-page .activity-intro p,
+.level14-page .ai-finish-section p,
+.level14-page .ai-reward-section p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.level14-page .lesson-image {
+    font-size: 65px;
+    text-align: center;
+    margin: 20px auto;
+}
+
+.level14-page .lesson-progress,
+.level14-page .activity-progress {
+    text-align: center;
+    font-weight: bold;
+    color: #234c38;
+    margin: 20px auto;
+    font-size: 17px;
+}
+
+.level14-page .remember-box {
+    background: #fff8e8;
+    border-left: 5px solid #234c38;
+    padding: 15px;
+    margin: 25px 0 10px;
+    border-radius: 5px;
+    line-height: 1.6;
+}
+
+.level14-page .ai-example-list li {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+
+/* BUTTONS */
+
+.level14-page .lesson-next-button,
+.level14-page .activity-check-button,
+.level14-page .activity-next-button,
+.level14-page .finish-button {
+    display: block;
+    margin: 25px auto 0;
+    padding: 12px 25px;
+    background: #234c38;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+.level14-page .lesson-next-button:hover,
+.level14-page .activity-check-button:hover,
+.level14-page .activity-next-button:hover,
+.level14-page .finish-button:hover {
+    background: #356b4e;
+}
+
+.level14-page button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* ACTIVITY SECTION */
+
+.level14-page .ai-activity-section > h2 {
+    text-align: center;
+}
+
+.level14-page .activity-intro {
+    text-align: center;
+}
+
+.level14-page .activity-question {
+    background: #fff8e8;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 20px 0;
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: center;
+    font-weight: bold;
+}
+
+
+/* ANSWER OPTIONS */
+
+.level14-page .activity-options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.level14-page .activity-option {
+    width: 100%;
+    padding: 15px;
+    background: white;
+    border: 2px solid #d8ded8;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: left;
+    font-family: inherit;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.level14-page .activity-option:hover {
+    border-color: #234c38;
+    background: #f5f8f4;
+}
+
+.level14-page .activity-option.selected-option {
+    border-color: #234c38;
+    background: #e8f0e9;
+    font-weight: bold;
+}
+
+.level14-page .activity-option:disabled {
+    opacity: 1;
+    cursor: default;
+}
+
+
+/* FEEDBACK */
+
+.level14-page .activity-feedback {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 20px;
+    line-height: 1.6;
+}
+
+.level14-page .correct-feedback {
+    color: #267044;
+}
+
+
+/* FINISH AND REWARD */
+
+.level14-page .ai-finish-section,
+.level14-page .ai-reward-section {
+    text-align: center;
+}
+
+.level14-page .reward-animal {
+    font-size: 100px;
+    margin: 25px auto;
+}
+
+.level14-page .next-level-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #234c38;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.level14-page .next-level-button:hover {
+    background: #356b4e;
+}
+
