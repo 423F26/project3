@@ -1,39 +1,696 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Level 2</title>
+    <title>Level 14 - Zoo Coding</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
 
-        <header class="navbar">
-            <a href="index.html" class="logo" aria-label="Zoo Coding home">
-                🦁
-            </a>
+<body class="level14-page">
 
-            <div class="site-title">Zoo Coding</div>
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+        <a href="index.html" class="logo" aria-label="Zoo Coding home">🦁</a>
+        <div class="site-title">Zoo Coding</div>
 
-            <div class="menu-container">
-                <button
-                    class="menu-button"
-                    id="menuButton"
-                    aria-label="Open navigation menu"
-                    aria-expanded="false">
-                    <span>▦</span>
+        <div class="menu-container">
+            <button class="menu-button" id="menuButton" aria-label="Open navigation menu">
+                <span>▦</span>
+            </button>
+
+            <nav class="dropdown-menu" id="dropdownMenu" hidden>
+                <a href="index.html">Levels</a>
+                <a href="FAQ.html">FAQ</a>
+                <a href="index.html">Home</a>
+            </nav>
+        </div>
+    </header>
+
+
+    <main class="level14-main">
+
+        <h1>Level 14: Artificial Intelligence</h1>
+
+
+        <!-- ============================= -->
+        <!-- LESSON CARDS                  -->
+        <!-- ============================= -->
+
+        <section id="lessonSection">
+
+            <div class="lesson-progress" id="lessonProgress">
+                Lesson 1 of 5
+            </div>
+
+
+            <!-- CARD 1 -->
+            <article class="lesson-card" id="lessonCard1">
+
+                <h2>What Is Artificial Intelligence?</h2>
+
+                <div class="lesson-image">🤖</div>
+
+                <p>
+                    Have you ever talked to a computer, asked a phone a question,
+                    or seen a video recommended just for you? You might have
+                    already used <strong>Artificial Intelligence</strong>,
+                    also called <strong>AI</strong>!
+                </p>
+
+                <p>
+                    AI is technology that allows computers to do tasks that
+                    usually require human intelligence. This can include
+                    recognizing pictures, understanding language, answering
+                    questions, and making predictions.
+                </p>
+
+                <p>
+                    AI is different from a regular computer program because
+                    it can use patterns in information to make predictions
+                    or create responses.
+                </p>
+
+                <p>
+                    For example, a regular calculator follows instructions
+                    to solve math problems. An AI program might recognize
+                    animals in pictures or help answer questions using
+                    information it has learned.
+                </p>
+
+                <div class="remember-box">
+                    <strong>Remember:</strong> AI is a tool created by people.
+                    It doesn't think or understand the world exactly like
+                    a human does!
+                </div>
+
+                <button class="lesson-next-button" data-next="1">
+                    Next
                 </button>
 
-                <nav class="dropdown-menu" id="dropdownMenu" hidden>
-                    <a href="index.html">Levels</a>
-                    <a href="FAQ.html">FAQ</a>
-                    <a href="index.html">Home</a>
-                </nav>
+            </article>
+
+
+            <!-- CARD 2 -->
+            <article class="lesson-card" id="lessonCard2" hidden>
+
+                <h2>How Does AI Work?</h2>
+
+                <div class="lesson-image">🧠</div>
+
+                <p>
+                    AI systems learn from information called <strong>data</strong>.
+                    Data can include pictures, words, sounds, numbers, and much more.
+                </p>
+
+                <p>
+                    During a process called <strong>training</strong>, an AI
+                    system looks at examples and learns to recognize patterns.
+                </p>
+
+                <p>
+                    Imagine showing an AI thousands of pictures of cats and dogs.
+                    As it studies those pictures, it can learn patterns that
+                    often help tell the animals apart.
+                </p>
+
+                <p>
+                    Later, when it sees a new picture, it can use those patterns
+                    to make a prediction about whether the picture shows a cat
+                    or a dog.
+                </p>
+
+                <p>
+                    AI doesn't learn exactly like people do. It uses mathematical
+                    processes to find patterns in information.
+                </p>
+
+                <div class="remember-box">
+                    <strong>Remember:</strong> AI uses information from examples
+                    to recognize patterns and make predictions. The quality and
+                    variety of its training information matter!
+                </div>
+
+                <button class="lesson-next-button" data-next="2">
+                    Next
+                </button>
+
+            </article>
+
+
+            <!-- CARD 3 -->
+            <article class="lesson-card" id="lessonCard3" hidden>
+
+                <h2>What Can AI Do?</h2>
+
+                <div class="lesson-image">🌎</div>
+
+                <p>
+                    AI can do many different things! People create AI tools
+                    to help solve problems, complete tasks, and make everyday
+                    activities easier.
+                </p>
+
+                <ul class="ai-example-list">
+                    <li>
+                        <strong>Education:</strong> AI can help explain difficult
+                        topics, answer questions, and provide practice activities.
+                    </li>
+
+                    <li>
+                        <strong>Entertainment:</strong> AI can recommend videos,
+                        music, and games based on what someone enjoys.
+                    </li>
+
+                    <li>
+                        <strong>Creativity:</strong> Some AI tools can help
+                        generate pictures, stories, and other creative ideas.
+                    </li>
+
+                    <li>
+                        <strong>Communication:</strong> AI can help translate
+                        languages and recognize spoken words.
+                    </li>
+
+                    <li>
+                        <strong>Science:</strong> Researchers can use AI to
+                        study large amounts of information and make predictions.
+                    </li>
+                </ul>
+
+                <p>
+                    AI is already part of many technologies people use every day,
+                    even when they don't realize it!
+                </p>
+
+                <div class="remember-box">
+                    <strong>Remember:</strong> AI is designed to help people
+                    accomplish different tasks, but it doesn't replace the
+                    creativity, knowledge, and decisions of humans.
+                </div>
+
+                <button class="lesson-next-button" data-next="3">
+                    Next
+                </button>
+
+            </article>
+
+
+            <!-- CARD 4 -->
+            <article class="lesson-card" id="lessonCard4" hidden>
+
+                <h2>Can AI Make Mistakes?</h2>
+
+                <div class="lesson-image">❓</div>
+
+                <p>
+                    You might think that computers always get things right,
+                    but that's not true! <strong>AI can make mistakes</strong>,
+                    just like people can.
+                </p>
+
+                <p>
+                    AI learns from information, and sometimes that information
+                    is incomplete, outdated, or incorrect. It can also
+                    misunderstand a question or create an answer that sounds
+                    correct but isn't.
+                </p>
+
+                <p>
+                    For example, imagine asking an AI tool a question about space.
+                    It might give you an answer that sounds very convincing,
+                    but includes incorrect information.
+                </p>
+
+                <p>
+                    That's why it's important to <strong>check the information
+                    AI gives you</strong> instead of automatically believing
+                    everything it says.
+                </p>
+
+                <p>You can:</p>
+
+                <ul>
+                    <li>Look up information using reliable sources.</li>
+                    <li>Compare answers from different sources.</li>
+                    <li>Ask a teacher or trusted adult if something seems confusing.</li>
+                    <li>Think about whether an answer actually makes sense.</li>
+                </ul>
+
+                <div class="remember-box">
+                    <strong>Remember:</strong> Just because an AI gives you
+                    an answer doesn't mean the answer is correct!
+                </div>
+
+                <button class="lesson-next-button" data-next="4">
+                    Next
+                </button>
+
+            </article>
+
+
+            <!-- CARD 5 -->
+            <article class="lesson-card" id="lessonCard5" hidden>
+
+                <h2>Using AI Responsibly</h2>
+
+                <div class="lesson-image">🤝</div>
+
+                <p>
+                    AI can be a very helpful tool, but it's important to know
+                    how to use it safely and responsibly.
+                </p>
+
+                <p>
+                    <strong>1. Protect your information.</strong><br>
+                    Never share private information, such as your home address,
+                    passwords, or phone number, with an AI tool.
+                </p>
+
+                <p>
+                    <strong>2. Check what AI tells you.</strong><br>
+                    AI can make mistakes, so always check important information
+                    using reliable sources.
+                </p>
+
+                <p>
+                    <strong>3. Use your own ideas.</strong><br>
+                    AI can help you brainstorm and learn, but you should still
+                    do your own thinking and schoolwork. Don't pretend AI-generated
+                    work is entirely your own.
+                </p>
+
+                <p>
+                    <strong>4. Be kind and thoughtful.</strong><br>
+                    Think about how the information you create or share could
+                    affect other people.
+                </p>
+
+                <p>
+                    <strong>5. Ask for help when you're unsure.</strong><br>
+                    A teacher or trusted adult can help you decide whether an
+                    AI tool is appropriate for what you're doing.
+                </p>
+
+                <div class="remember-box">
+                    <strong>Remember:</strong> AI is a tool. People are
+                    responsible for how they choose to use it!
+                </div>
+
+                <button class="lesson-next-button" id="startActivitiesButton">
+                    Start Activities
+                </button>
+
+            </article>
+
+        </section>
+
+        <section class="ai-activity-section" id="activitySection" hidden>
+
+            <h2>Time to Become an AI Detective!</h2>
+
+            <div class="activity-intro">
+                <div class="lesson-image">🔎</div>
+
+                <p>
+                    You've learned about artificial intelligence, how it works,
+                    and how people use it. Now it's time to test what you've learned!
+                </p>
+
+                <p>
+                    Complete all four activities to earn your new animal reward.
+                </p>
             </div>
-        </header>
-    <h1>Level 14: What is Artificial Intelligence?</h1>
-    <button><a href="index.html">Back to the home page</a></button>
-    
-<script type="module" src="js/auth-guard.js"></script>
+
+
+            <div class="activity-progress" id="activityProgress">
+                Activity 1 of 4
+            </div>
+
+
+            <div class="activity-card">
+
+                <h3 id="activityTitle">Activity 1: Is It AI?</h3>
+
+                <p id="activityInstructions">
+                    Decide whether the example uses artificial intelligence.
+                </p>
+
+                <div class="activity-question" id="activityQuestion">
+                    A phone recognizes a person's face to unlock the screen.
+                </div>
+
+                <div class="activity-options" id="activityOptions">
+                </div>
+
+                <p class="activity-feedback" id="activityFeedback"></p>
+
+                <button class="activity-check-button" id="activityCheckButton">
+                    Check Answer
+                </button>
+
+                <button class="activity-next-button" id="activityNextButton" hidden>
+                    Next
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="ai-finish-section" id="finishSection" hidden>
+
+            <h2>You Did It, AI Detective!</h2>
+
+            <div class="lesson-image">🎉</div>
+
+            <p>
+                You completed all four activities and learned how artificial
+                intelligence works!
+            </p>
+
+            <p>
+                Remember: AI can be a helpful tool, but it's important to
+                think for yourself and check the information it gives you.
+            </p>
+
+            <button class="finish-button" id="finishButton">
+                I did it!
+            </button>
+
+        </section>
+
+        <section class="ai-reward-section" id="rewardSection" hidden>
+
+            <h2>You Unlocked a New Animal!</h2>
+
+            <div class="reward-animal">🦉</div>
+
+            <p>Congratulations! You completed Level 14!</p>
+
+            <a href="level15.html" class="next-level-button">
+                Next Level
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- ============================= -->
+    <!-- JAVASCRIPT                    -->
+    <!-- ============================= -->
+
+    <script>
+
+        // NAVIGATION MENU
+
+        const menuButton = document.getElementById("menuButton");
+        const dropdownMenu = document.getElementById("dropdownMenu");
+
+        menuButton.addEventListener("click", function () {
+            dropdownMenu.hidden = !dropdownMenu.hidden;
+        });
+
+
+        // LESSON CARDS
+
+        const lessonCards = [
+            document.getElementById("lessonCard1"),
+            document.getElementById("lessonCard2"),
+            document.getElementById("lessonCard3"),
+            document.getElementById("lessonCard4"),
+            document.getElementById("lessonCard5")
+        ];
+
+        const lessonProgress = document.getElementById("lessonProgress");
+
+        function showLesson(number) {
+
+            lessonCards.forEach(function (card) {
+                card.hidden = true;
+            });
+
+            lessonCards[number].hidden = false;
+
+            lessonProgress.textContent = "Lesson " + (number + 1) + " of 5";
+        }
+
+
+        // NEXT BUTTONS BETWEEN LESSON CARDS
+
+        const lessonNextButtons = document.querySelectorAll("[data-next]");
+
+        lessonNextButtons.forEach(function (button) {
+
+            button.addEventListener("click", function () {
+
+                const nextNumber = Number(button.dataset.next);
+
+                showLesson(nextNumber);
+
+            });
+
+        });
+
+
+        // START THE ACTIVITIES AFTER THE LAST CARD
+
+        const startActivitiesButton = document.getElementById("startActivitiesButton");
+
+        startActivitiesButton.addEventListener("click", function () {
+
+            document.getElementById("lessonSection").hidden = true;
+            document.getElementById("activitySection").hidden = false;
+
+            loadActivity();
+
+        });
+
+
+        // ACTIVITY QUESTIONS
+
+        const activities = [
+
+            // ACTIVITY 1: IS IT AI?
+
+            {
+                title: "Activity 1: Is It AI?",
+                instructions: "Decide whether the example uses artificial intelligence.",
+                question: "A phone recognizes a person's face to unlock the screen.",
+                options: [
+                    "Yes, this uses AI.",
+                    "No, this does not use AI."
+                ],
+                correct: 0,
+                explanation: "Correct! Some phones use AI to recognize patterns in a person's face."
+            },
+
+
+            // ACTIVITY 2: TEACH THE ROBOT
+
+            {
+                title: "Activity 2: Teach the Robot!",
+                instructions: "Imagine an AI has studied many labeled pictures of cats and dogs. It now sees a new picture. What should it do?",
+                question: "The robot sees a picture of a dog it has never seen before. What should it do?",
+                options: [
+                    "Guess based on patterns it learned from other pictures.",
+                    "Know the answer because it is a robot.",
+                    "Choose an answer without looking at the picture."
+                ],
+                correct: 0,
+                explanation: "That's right! AI uses patterns it learned during training to make a prediction about new information."
+            },
+
+
+            // ACTIVITY 3: SPOT THE MISTAKE
+
+            {
+                title: "Activity 3: Spot the Mistake!",
+                instructions: "An AI assistant gives you an answer. Can you tell whether it is correct?",
+                question: "The AI says: 'The Sun goes around the Earth.' What should you do?",
+                options: [
+                    "Believe it because AI is always correct.",
+                    "Check the answer using a reliable source.",
+                    "Share the answer with everyone."
+                ],
+                correct: 1,
+                explanation: "Great job! AI can make mistakes. Checking information with reliable sources helps us find correct answers."
+            },
+
+
+            // ACTIVITY 4: AI DETECTIVE
+
+            {
+                title: "Activity 4: AI Detective Challenge!",
+                instructions: "Use what you've learned about using AI responsibly.",
+                question: "You ask an AI tool to help with homework. It gives you an answer, but you aren't sure if it is correct. What should you do?",
+                options: [
+                    "Copy it immediately.",
+                    "Assume the AI is always right.",
+                    "Check the answer using your textbook or another reliable source."
+                ],
+                correct: 2,
+                explanation: "Exactly! AI can help you learn, but you should check its answers and use your own thinking."
+            }
+
+        ];
+
+
+        // ACTIVITY VARIABLES
+
+        let currentActivity = 0;
+        let selectedAnswer = null;
+        let activityCompleted = false;
+
+        const activityTitle = document.getElementById("activityTitle");
+        const activityInstructions = document.getElementById("activityInstructions");
+        const activityQuestion = document.getElementById("activityQuestion");
+        const activityOptions = document.getElementById("activityOptions");
+        const activityFeedback = document.getElementById("activityFeedback");
+        const activityProgress = document.getElementById("activityProgress");
+
+        const activityCheckButton = document.getElementById("activityCheckButton");
+        const activityNextButton = document.getElementById("activityNextButton");
+
+
+        // LOAD AN ACTIVITY
+
+        function loadActivity() {
+
+            const activity = activities[currentActivity];
+
+            activityTitle.textContent = activity.title;
+            activityInstructions.textContent = activity.instructions;
+            activityQuestion.textContent = activity.question;
+
+            activityProgress.textContent =
+                "Activity " + (currentActivity + 1) + " of " + activities.length;
+
+            activityFeedback.textContent = "";
+            activityFeedback.classList.remove("correct-feedback");
+
+            selectedAnswer = null;
+            activityCompleted = false;
+
+            activityCheckButton.hidden = false;
+            activityCheckButton.disabled = false;
+            activityNextButton.hidden = true;
+
+            activityOptions.innerHTML = "";
+
+            activity.options.forEach(function (option, index) {
+
+                const optionButton = document.createElement("button");
+
+                optionButton.className = "activity-option";
+                optionButton.textContent = option;
+
+                optionButton.addEventListener("click", function () {
+
+                    if (activityCompleted) {
+                        return;
+                    }
+
+                    selectedAnswer = index;
+
+                    const allOptions = activityOptions.querySelectorAll("button");
+
+                    allOptions.forEach(function (item) {
+                        item.classList.remove("selected-option");
+                    });
+
+                    optionButton.classList.add("selected-option");
+
+                });
+
+                activityOptions.appendChild(optionButton);
+
+            });
+
+        }
+
+
+        // CHECK THE STUDENT'S ANSWER
+
+        activityCheckButton.addEventListener("click", function () {
+
+            if (selectedAnswer === null) {
+                activityFeedback.textContent = "Choose an answer first!";
+                return;
+            }
+
+            const activity = activities[currentActivity];
+
+            if (selectedAnswer === activity.correct) {
+
+                activityFeedback.textContent = activity.explanation;
+                activityFeedback.classList.add("correct-feedback");
+
+                activityCompleted = true;
+
+                activityCheckButton.disabled = true;
+                activityNextButton.hidden = false;
+
+                const allOptions = activityOptions.querySelectorAll("button");
+
+                allOptions.forEach(function (option) {
+                    option.disabled = true;
+                });
+
+            } else {
+
+                activityFeedback.textContent =
+                    "Not quite! Think about what you learned in the lesson cards and try again.";
+
+            }
+
+        });
+
+
+        // MOVE TO THE NEXT ACTIVITY
+
+        activityNextButton.addEventListener("click", function () {
+
+            currentActivity++;
+
+            if (currentActivity < activities.length) {
+
+                loadActivity();
+
+            } else {
+
+                document.getElementById("activitySection").hidden = true;
+                document.getElementById("finishSection").hidden = false;
+
+            }
+
+        });
+
+
+        // FINISH AND UNLOCK THE REWARD
+
+        document.getElementById("finishButton").addEventListener("click", function () {
+
+            document.getElementById("finishSection").hidden = true;
+            document.getElementById("rewardSection").hidden = false;
+
+            let unlockedRewards = JSON.parse(
+                localStorage.getItem("unlockRewards")
+            ) || [];
+
+            if (!unlockedRewards.includes("level14")) {
+                unlockedRewards.push("level14");
+            }
+
+            localStorage.setItem(
+                "unlockRewards",
+                JSON.stringify(unlockedRewards)
+            );
+
+        });
+
+    </script>
+
 </body>
 </html>
